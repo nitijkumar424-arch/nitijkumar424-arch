@@ -30,29 +30,21 @@
 
 ## About Me
 
-```typescript
-const nitij = {
-  name: "Nitij Kumar",
-  role: "Full Stack Developer & AI Enthusiast",
-  education: "B.Tech Computer Science (Final Year)",
-  location: "India",
-  
-  currentlyBuilding: "NEXUS AI - Next-gen AI Chat Platform",
-  
-  skills: {
-    languages: ["TypeScript", "JavaScript", "Python", "Java", "C++"],
-    frontend: ["React", "Next.js", "Tailwind CSS", "Framer Motion"],
-    backend: ["Node.js", "Express", "FastAPI", "Django"],
-    database: ["PostgreSQL", "MongoDB", "Redis", "Firebase"],
-    ai_ml: ["TensorFlow", "PyTorch", "LangChain", "OpenAI API"],
-    devOps: ["Docker", "AWS", "Vercel", "GitHub Actions"],
-  },
-  
-  passions: ["Building AI-powered applications", "Open Source", "Clean Code"],
-  
-  funFact: "I debug with console.log and I'm proud of it!"
-};
-```
+<img align="right" src="https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/reactjs.svg" width="100"/>
+
+- Final Year **B.Tech Computer Science** Student
+- Passionate about **AI/ML** and **Full Stack Development**
+- Currently building **NEXUS AI** - Next-gen AI Chat Platform
+- Love exploring new technologies and solving complex problems
+- Open to collaborations on interesting projects
+
+<br/>
+
+| **Role** | Full Stack Developer & AI Enthusiast |
+|----------|--------------------------------------|
+| **Location** | India |
+| **Education** | B.Tech Computer Science (Final Year) |
+| **Currently Building** | [NEXUS AI](https://nexusai-mauve.vercel.app/) |
 
 ---
 
@@ -150,12 +142,17 @@ const nitij = {
 
 ---
 
-## What I'm Currently Working On
+## Currently Learning
 
-- Building production-ready AI applications
-- Contributing to open-source projects
-- Learning advanced system design patterns
-- Exploring the latest in LLM and AI agents
+<div align="center">
+
+| Area | Technologies |
+|------|-------------|
+| **AI/ML** | LangChain, RAG, Vector Databases, Fine-tuning LLMs |
+| **Cloud** | AWS Solutions Architecture, Kubernetes |
+| **System Design** | Microservices, Event-Driven Architecture |
+
+</div>
 
 ---
 
